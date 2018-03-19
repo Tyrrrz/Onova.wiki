@@ -1,0 +1,1 @@
+Onova's `UpdateManager` uses an implementation of `IPackageResolver` to tell it where to look for updates. There are quite a few built-in package resolvers that can use out of the box -- use the sidebar to learn about them.
