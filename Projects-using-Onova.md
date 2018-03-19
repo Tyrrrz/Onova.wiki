@@ -1,0 +1,2 @@
+- [Tyrrrz/OsuHelper](https://github.com/Tyrrrz/OsuHelper)
+- [Tyrrrz/DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter)
