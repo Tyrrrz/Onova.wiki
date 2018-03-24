@@ -1,1 +1,5 @@
-Onova's `UpdateManager` uses an implementation of `IPackageResolver` to tell it where to look for updates. There are quite a few built-in package resolvers that can use out of the box -- use the sidebar to learn about them.
+Onova's `UpdateManager` uses an implementation of `IPackageResolver` to tell it where to look for updates.
+
+- [Resolving packages from your own web server (WebPackageResolver)](https://github.com/Tyrrrz/Onova/wiki/Resolving-packages-from-file-system-(LocalPackageResolver))
+- [Resolving packages from GitHub (GithubPackageResolver)](https://github.com/Tyrrrz/Onova/wiki/Resolving-packages-from-GitHub-(GithubPackageResolver))
+- [Resolving packages from your own web server (WebPackageResolver)](https://github.com/Tyrrrz/Onova/wiki/Resolving-packages-from-your-own-web-server-(WebPackageResolver))
