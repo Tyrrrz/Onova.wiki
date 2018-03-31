@@ -42,6 +42,8 @@ namespace WindowsFormsApp1
 
 Install Onova either through the UI or by typing `Install-Package Onova` in the package manager console.
 
+_Note: this guide assumes you have the latest version of Onova installed._
+
 ![](https://i.imgur.com/wIxa2hs.png)
 
 ## Step 3 -- configure the update manager
