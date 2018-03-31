@@ -46,7 +46,7 @@ Install Onova either through the UI or by typing `Install-Package Onova` in the 
 
 ## Step 3 -- configure the update manager
 
-In this example we will be using `LocalPackageResolver` which will look for application packages in a specified directory. We'll also be using `ZipPackageExtractor` because our packages are going to be zip archives.
+In this example, we will be using `LocalPackageResolver` which will look for application packages in a specified directory. We'll also be using `ZipPackageExtractor` because our packages are going to be zip archives.
 
 Create an empty directory somewhere (e.g. `c:\Projects\MyApp\OnovaPackages\`), it will function as the package repository.
 
@@ -92,7 +92,7 @@ namespace WindowsFormsApp1
             await _updateManager.PrepareUpdateAsync(check.LastVersion);
 
             // Launch updater and exit
-            await _updateManager.LaunchUpdaterAsync(check.LastVersion);
+            _updateManager.LaunchUpdater(check.LastVersion);
             Application.Exit();
         }
 
