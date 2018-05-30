@@ -1,6 +1,6 @@
 In Onova, update installation is performed in two high-level steps:
 1. Prepare the update -- done in `PrepareUpdateAsync()`.
-2. Apply the update -- started by `LaunchUpdaterAsync()`.
+2. Apply the update -- started by `LaunchUpdater()`.
 
 ## Prepare the update
 
@@ -15,7 +15,7 @@ The steps are as following:
 
 ## Apply the update
 
-Since the application cannot overwrite its own files while it's running, an external updater (`Onova.Updater`) is used. Calling `LaunchUpdaterAsync` simply launches the updater, passing required command line arguments. It also determines whether the updater needs to be launched with elevated privileges by checking if it can write to the target directory.
+Since the application cannot overwrite its own files while it's running, an external updater (`Onova.Updater`) is used. Calling `LaunchUpdater` simply launches the updater, passing required command line arguments. It also determines whether the updater needs to be launched with elevated privileges by checking if it can write to the target directory.
 
 ### External updater
 
