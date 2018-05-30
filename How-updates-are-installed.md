@@ -31,4 +31,4 @@ The steps are as following:
 
 ## Cleaning up
 
-Onova deletes temporary files once it's done using them, but there are two that are left over -- the external updater executable and the log file. If you wish to delete everything you can call the `Cleanup()` method which deletes the entire temporary directory.
+Onova deletes temporary files once it's done using them, but there are two that cannot be deleted during update -- the external updater executable and the log file. If you wish to delete everything you can call the `Cleanup()` method (e.g. at startup) which deletes the entire temporary directory.
