@@ -1,2 +1,3 @@
 - [Tyrrrz/OsuHelper](https://github.com/Tyrrrz/OsuHelper)
 - [Tyrrrz/DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter)
+- [Tyrrrz/YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader)
