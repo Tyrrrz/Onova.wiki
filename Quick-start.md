@@ -127,6 +127,6 @@ Build your application again, but this time put the binaries into a zip file cal
 
 ## Step 6 -- update the application
 
-Open the initial version of the app, the text box should say the application version is `1.0.0.0`. If you press the update button, it will find the package we just added and perform an update.
+Open the initial version of the app, the text box should say the application version is `1.0.0.0`. If you press the update button now, it will find the package we just added and perform an update.
 
 ![](https://i.imgur.com/QF3X20o.png)
